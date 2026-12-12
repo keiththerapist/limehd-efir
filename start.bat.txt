@@ -1,0 +1,4 @@
+@echo off
+set PATH=%CD%;%PATH%
+.venv\Scripts\python limehd_gui.py
+pause
